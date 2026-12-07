@@ -1,0 +1,17 @@
+/* Solo afecta a la Calculadora */
+.tarjeta {
+  border: 2px solid #c8102e;
+}
+h2 { color: #c8102e; }
+
+input {
+  width: 100px;
+  padding: 8px;
+  margin: 5px;
+  font-size: 20px;
+}
+
+button {
+  background-color: #c8102e;
+  color: white;
+}

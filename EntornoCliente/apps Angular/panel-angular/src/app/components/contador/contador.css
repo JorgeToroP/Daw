@@ -1,0 +1,9 @@
+/* Estos estilos SOLO afectan al componente Contador */
+.tarjeta {
+  border: 2px solid #c8102e;
+  background-color: #fdecee;
+}
+
+h2 {
+  color: #c8102e;
+}

@@ -1,0 +1,14 @@
+<header>
+  <h1>Mi panel en Angular</h1>
+  <button (click)="alternarReloj()">
+    {{ mostrarReloj ? 'Ocultar' : 'Mostrar' }} reloj
+  </button>
+</header>
+
+<main class="panel">
+  <app-contador></app-contador>
+
+  @if (mostrarReloj) {
+    <app-reloj></app-reloj>
+  }
+</main>
