@@ -1,12 +1,17 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+
+import { Contador } from './components/contador/contador';
+import { Reloj } from './components/reloj/reloj';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [Contador, Reloj],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('miPanel');
+  mostrarReloj = true;
+  alternarReloj() {
+    this.mostrarReloj = !this.mostrarReloj;
+  }
 }

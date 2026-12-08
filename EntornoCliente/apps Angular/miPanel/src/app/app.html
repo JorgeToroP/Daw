@@ -1,1 +1,16 @@
-<h1>Componentes</h1>
+<header>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <h1 id="titulo">Mi panel de Angular</h1>
+    <button (click)="alternarReloj()">
+        {{ mostrarReloj ? 'Ocultar Reloj' : 'Mostrar Reloj' }}
+    </button>
+</header>
+
+<main class="panel">
+    <app-contador></app-contador>
+    @if (mostrarReloj) {
+        <app-reloj></app-reloj>
+    }
+</main>

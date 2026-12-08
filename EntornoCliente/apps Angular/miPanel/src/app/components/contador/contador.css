@@ -1,0 +1,22 @@
+.tarjeta {
+    border: 2px solid #3e10c8;
+    border-radius: 8px;
+    background: #22aba4;
+    padding: 24px;
+    text-align: center;
+}
+
+h2 {
+    color: #1035c8;
+    margin: 0 0 16px;
+}
+
+.valor {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+button {
+    margin: 0 4px;
+    padding: 6px 12px;
+}

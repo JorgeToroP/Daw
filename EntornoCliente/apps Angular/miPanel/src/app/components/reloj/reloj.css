@@ -1,0 +1,17 @@
+.tarjeta {
+    border: 2px solid #2c4a7c;
+    border-radius: 8px;
+    background: #e8edf7;
+    padding: 24px;
+    text-align: center;
+}
+
+h2 {
+    color: #2c4a7c;
+    margin: 0 0 16px;
+}
+
+.hora {
+    font-size: 40px;
+    font-weight: bold;
+}

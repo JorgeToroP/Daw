@@ -1,0 +1,19 @@
+.cabecera {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #333; color: white;
+padding: 16px 24px;
+}
+.cabecera h1 { margin: 0; font-size: 24px; }
+.panel {
+display: flex; gap: 24px;
+align-items: flex-start;
+padding: 24px; background: #f2f2f2;
+min-height: 200px;
+}
+app-contador, app-reloj { flex: 1; }
+
+titulo {
+    font-size: 24px;
+}
