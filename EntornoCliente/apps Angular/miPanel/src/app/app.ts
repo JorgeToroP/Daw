@@ -1,13 +1,11 @@
-import { Component, signal } from '@angular/core';
-
+import { Component } from '@angular/core';
 import { Contador } from './components/contador/contador';
 import { Reloj } from './components/reloj/reloj';
-
 @Component({
-  imports: [Contador, Reloj],
   selector: 'app-root',
-  styleUrl: './app.css',
+  imports: [Contador, Reloj],
   templateUrl: './app.html',
+  styleUrl: './app.css'
 })
 export class App {
   mostrarReloj = true;
