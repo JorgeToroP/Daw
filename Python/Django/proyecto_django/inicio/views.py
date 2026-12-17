@@ -1,4 +1,12 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 
 def home(request):
-    return HttpResponse("<h1>¡Hola, Django!</h1><p>Mi primera página con Django.</p>")
+    contexto = {
+        'nombre': 'Jorge',
+        'asignaturas': ['Python', 'Despliegue', 'servidor', 'Base de datos'],
+        'aprobado': True,
+    }
+    return render(request, 'inicio/home.html', contexto)
+
+def sobre(request):
+    return render(request, 'inicio/sobre.html', {'nombre': 'Jorge'})

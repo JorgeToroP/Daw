@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio</title>
+</head>
+<body>
+    <h1>¡Hola, {{ nombre }}!</h1>
+    <p>Tienes {{ asignaturas|length }} asignaturas este curso:</p>
+
+    <ul>
+        {% for asignatura in asignaturas %}
+            <li>{{ asignatura }}</li>
+        {% endfor %}
+    </ul>
+
+    {% if aprobado %}
+        <p>¡Vas aprobando todo! 🎉</p>
+    {% else %}
+        <p>Toca estudiar un poco más.</p>
+    {% endif %}
+</body>
+</html>
