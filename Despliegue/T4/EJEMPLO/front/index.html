@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apache consulta a Tomcat</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main>
+        <h1>Cliente alojado en Apache</h1>
+        <p>
+            Esta página procede de Apache, pero los datos se solicitan
+            al servidor de aplicaciones Tomcat.
+        </p>
+
+        <button id="boton-cargar">Consultar Tomcat</button>
+        <p id="estado">Pulsa el botón para obtener la información.</p>
+
+        <section id="resultado" class="oculto">
+            <h2 id="titulo-curso"></h2>
+            <p><strong>Profesor:</strong> <span id="profesor"></span></p>
+            <p><strong>Aula:</strong> <span id="aula"></span></p>
+            <p><strong>Alumnos matriculados:</strong> <span id="alumnos"></span></p>
+            <h3>Temas</h3>
+            <ul id="lista-temas"></ul>
+        </section>
+
+        <aside>
+            <strong>Arquitectura:</strong>
+            navegador → Apache (HTML y JavaScript) → Tomcat (JSON)
+        </aside>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -9,4 +9,4 @@ def home(request):
     return render(request, 'inicio/home.html', contexto)
 
 def sobre(request):
-    return render(request, 'inicio/sobre.html', {'nombre': 'Jorge'})
+    return render(request, 'inicio/sobre.html', {'nombre': 'Jorge Toro'})
